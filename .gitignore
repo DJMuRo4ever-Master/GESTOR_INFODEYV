@@ -1,0 +1,37 @@
+# Visual Studio y archivos de usuario
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Compilación y publicación
+[Bb]in/
+[Oo]bj/
+TestResults/
+artifacts/
+*.apk
+*.aab
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+*.local.json
+secrets/
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Imágenes exportadas que pueden contener credenciales
+qr-exports/
+CASAS-QR*.png
+INFODEYV-QR*.png
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
